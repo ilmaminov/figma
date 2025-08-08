@@ -1,8 +1,10 @@
-* {
+*,
+*::after,
+*::before {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Segoe UI', sans-serif;
+  font-family: "Segoe UI", sans-serif;
 }
 
 body {
@@ -11,15 +13,17 @@ body {
   justify-content: center;
   align-items: center;
   height: 100vh;
+  padding: 0px 20px;
 }
 
 .container {
   display: flex;
   background-color: white;
   border-radius: 20px;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
   overflow: hidden;
-  width: 736px;
+  width: 100%;
+  max-width: 736px;
   height: 512px;
 }
 
@@ -138,6 +142,13 @@ body {
   transition: background 0.3s ease;
 }
 
-.continue-btn:hover {
-  background-color: #1f2a45;
+.container:hover {
+  background-color: blue;
+  transition-duration: 999ms;
+}
+.cantainer:active {
+  color: red;
+}
+.bir:focus {
+  background-color: yellow;
 }
